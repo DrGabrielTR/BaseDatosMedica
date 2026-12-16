@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: Para citar esta aplicación, utilice los datos de esta ficha.
+type: software
+title: BaseDatosMedica. Base de datos para Otoneurología
+version: 1.0.1
+authors:
+- family-names: Trinidad Ruiz
+  given-names: Gabriel
+  affiliation: Unidad de Otoneurología (CHUB). Universidad de Extremadura.
+  orcid: https://orcid.org/0000-0002-6917-4928
+abstract: Aplicación de historia clínica local para Otoneurología. La versión genérica se distribuye en un archivo HTML autocontenido.
+  Permite organizar visitas y revisiones, representar umbrales audiométricos y generar informes. El depósito contiene el programa,
+  su documentación y su licencia. No incluye historias clínicas ni datos de pacientes. Código bajo Apache License 2.0. Materiales
+  docentes y documentación originales bajo CC BY 4.0. Los materiales de terceros y logotipos quedan excluidos de estas licencias.
+keywords:
+- Otoneurología
+- Otorrinolaringología
+- Historia clínica
+- Audiometría
+license: Apache-2.0
+repository-code: https://github.com/DrGabrielTR/BaseDatosMedica
+url: https://github.com/DrGabrielTR/BaseDatosMedica
