@@ -1,6 +1,8 @@
 OTONEUROLOGÍA · HISTORIA CLÍNICA LOCAL · VERSIÓN GENÉRICA
 ========================================================
 
+[![DOI 10.5281/zenodo.25281215](https://zenodo.org/badge/DOI/10.5281/zenodo.25281215.svg)](https://doi.org/10.5281/zenodo.25281215)
+
 **Autor de la aplicación · Gabriel Trinidad Ruiz**  
 Unidad de Otoneurología (CHUB) · Universidad de Extremadura  
 [ORCID 0000-0002-6917-4928](https://orcid.org/0000-0002-6917-4928)
