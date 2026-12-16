@@ -1,6 +1,13 @@
 OTONEUROLOGÍA · HISTORIA CLÍNICA LOCAL · VERSIÓN GENÉRICA
 ========================================================
 
+**Autor de la aplicación · Gabriel Trinidad Ruiz**  
+Unidad de Otoneurología (CHUB) · Universidad de Extremadura  
+[ORCID 0000-0002-6917-4928](https://orcid.org/0000-0002-6917-4928)
+
+El código de la aplicación se distribuye bajo la [licencia Apache 2.0](LICENSE). La licencia no se aplica a los datos clínicos ni a los logotipos que introduzcan los usuarios.
+
+
 Archivo principal: Otoneurologia-generica.html
 Es un único archivo autocontenido. No necesita instalación ni conexión a Internet.
 Esta versión no lleva ninguna identificación de centro ni de profesional: cada
