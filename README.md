@@ -7,6 +7,14 @@ Unidad de Otoneurología (CHUB) · Universidad de Extremadura
 
 El código de la aplicación se distribuye bajo la [licencia Apache 2.0](LICENSE). La licencia no se aplica a los datos clínicos ni a los logotipos que introduzcan los usuarios.
 
+**Materiales docentes y documentación**
+
+© 2026 Gabriel Trinidad Ruiz. Los materiales docentes y la documentación originales de BaseDatosMedica se distribuyen bajo la licencia [Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Puedes compartirlos y adaptarlos, incluso con fines comerciales. Debes reconocer la autoría de Gabriel Trinidad Ruiz, citar la fuente, enlazar la licencia e indicar si has realizado cambios.
+
+Quedan fuera de CC BY 4.0 el código, los materiales de terceros, los logotipos, los datos clínicos y los archivos e informes que generen los usuarios.
+
 
 Archivo principal: Otoneurologia-generica.html
 Es un único archivo autocontenido. No necesita instalación ni conexión a Internet.
